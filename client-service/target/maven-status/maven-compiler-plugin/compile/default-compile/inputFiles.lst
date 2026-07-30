@@ -1,0 +1,7 @@
+/Users/macbook/Desktop/M2/MICROSERVICES/client-service/src/main/java/com/m2gl/foad/clientservice/ClientServiceApplication.java
+/Users/macbook/Desktop/M2/MICROSERVICES/client-service/src/main/java/com/m2gl/foad/clientservice/client/ClientProduit.java
+/Users/macbook/Desktop/M2/MICROSERVICES/client-service/src/main/java/com/m2gl/foad/clientservice/controleur/ClientControleur.java
+/Users/macbook/Desktop/M2/MICROSERVICES/client-service/src/main/java/com/m2gl/foad/clientservice/dao/ClientBD.java
+/Users/macbook/Desktop/M2/MICROSERVICES/client-service/src/main/java/com/m2gl/foad/clientservice/dto/Produit.java
+/Users/macbook/Desktop/M2/MICROSERVICES/client-service/src/main/java/com/m2gl/foad/clientservice/entites/Client.java
+/Users/macbook/Desktop/M2/MICROSERVICES/client-service/src/main/java/com/m2gl/foad/clientservice/repository/ClientRepository.java

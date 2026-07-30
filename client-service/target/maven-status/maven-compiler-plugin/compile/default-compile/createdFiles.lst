@@ -1,0 +1,7 @@
+com/m2gl/foad/clientservice/client/ClientProduit.class
+com/m2gl/foad/clientservice/dto/Produit.class
+com/m2gl/foad/clientservice/ClientServiceApplication.class
+com/m2gl/foad/clientservice/repository/ClientRepository.class
+com/m2gl/foad/clientservice/entites/Client.class
+com/m2gl/foad/clientservice/dao/ClientBD.class
+com/m2gl/foad/clientservice/controleur/ClientControleur.class

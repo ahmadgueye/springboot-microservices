@@ -1,0 +1,5 @@
+com/m2gl/foad/produitservice/dao/ProduitBD.class
+com/m2gl/foad/produitservice/ProduitServiceApplication.class
+com/m2gl/foad/produitservice/entites/Produit.class
+com/m2gl/foad/produitservice/controleur/ProduitControleur.class
+com/m2gl/foad/produitservice/repository/ProduitRepository.class
